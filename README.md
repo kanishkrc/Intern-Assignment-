@@ -36,4 +36,4 @@ A React-based web application that displays a list of products with infinite scr
 
 ## 🔗 Deployed Application
 
-Live Link: [Insert your Vercel/Netlify Link Here]
+Live Link: [https://intern-assignment-wheat-tau.vercel.app/]
