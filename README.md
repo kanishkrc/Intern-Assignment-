@@ -19,7 +19,7 @@ A React-based web application that displays a list of products with infinite scr
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+    git clone [https://github.com/kanishkrc/Intern-Assignment-.git](https://github.com/kanishkrc/Intern-Assignment-.git)
     ```
 2.  Navigate to the project directory:
     ```bash
